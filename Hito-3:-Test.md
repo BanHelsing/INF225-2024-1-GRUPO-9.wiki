@@ -4,9 +4,9 @@ El puerto para los test es:
 
 # Caso de prueba 1: Crear Usuario
 
-Input: nombre=Prueba, tipo=Funcionario, contraseña=12345, Vcontraseña=12345
+* Input: nombre=Prueba, tipo=Funcionario, contraseña=12345, Vcontraseña=12345
 
-Output esperado: 200 (Todo Ok)
+* Output esperado: 200 (Todo Ok)
 
 Contexto: En este end-point lo que buscamos es lograr crear un usuario en nuestra página de forma que
 sea posible posteriormente iniciar sesión con la web conectada a la base de datos y pasar al home.
