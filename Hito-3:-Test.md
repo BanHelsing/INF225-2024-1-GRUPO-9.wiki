@@ -1,5 +1,6 @@
 # Consideraciones
-El puerto para los test es:
+El puerto para los test es: 3000.
+se encuentran anotadas las URL en el test de forma que deben ser iguales al momento de probarlas.
 
 
 # Caso de prueba 1: Crear Usuario
