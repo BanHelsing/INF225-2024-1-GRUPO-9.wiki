@@ -81,5 +81,15 @@ Podemos notar que nuestro sistema no se ve afectado al aumentar a 500 usuarios e
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/3f12edb1-f8f3-4c2f-a877-be61796319e4)
 
-## Realizamos segunda simulacion con 700 usuarios en 1 seg.
+## Realizamos segunda simulacion con 600 usuarios en 1 seg.
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/daa1520d-f3e3-4afa-92a9-c9a70539ccb3)
+
+### Tabla con los resultados
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/5aa71640-f3cc-417f-82e4-cfbb35b4a1c5)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/e1883211-b045-4c50-aeb8-28dd9535274b)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/4690b56f-2187-4b20-b658-57b18e3bc250)
 
