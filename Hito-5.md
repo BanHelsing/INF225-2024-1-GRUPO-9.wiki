@@ -13,7 +13,7 @@ Issues en registrarse.php:
 
 # JMeter
 
-## Prueba con 100 hilos
+## Prueba con 100 user en 1 seg
 
 La prueba fue hecha en la direccion del segundo test , correspondiente a iniciar sesion
 
@@ -31,7 +31,7 @@ La prueba fue hecha en la direccion del segundo test , correspondiente a iniciar
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/adeffdf2-3fba-4de0-9264-9182e6213509)
 
-## Realizamos una segunda simulacion con 500 users
+## Realizamos una segunda simulacion con 500 users en 1 seg
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/549e4600-d339-4d5b-b90d-09f766911332)
 
@@ -45,4 +45,20 @@ La prueba fue hecha en la direccion del segundo test , correspondiente a iniciar
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/98dddb57-f59c-4845-8e4a-7766f8a93372)
 
-Podemos observar que con 500 usuarios el sistema comienza a sufrir saturacion y mal funcionamiento.
+Podemos observar que con 500 usuarios en 1 seg el sistema comienza a sufrir saturacion y mal funcionamiento. En el contexto de simular un ataque DDos.
+
+# Simulacion de 100 usuarios en 10 seg.
+ 
+Simulacion en la direccion del primer test la cual corresponde a crear usuarios.
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/fc52dd6e-aa5d-4714-87c3-b25feff928df)
+
+# Tabla con los resultados
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/b5b9589c-f8d9-4d7c-b3d1-5f9fe3db9970)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/279ba879-2592-4427-bd0e-bfbf669d543a)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/4c135dc8-ffcf-4a09-b3d1-6ca1001443db)
+
+
