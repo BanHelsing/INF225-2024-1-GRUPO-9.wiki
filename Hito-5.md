@@ -13,13 +13,11 @@ Issues en registrarse.php:
 
 # JMeter
 
-## Prueba con 100 user en 1 seg
-
-La prueba fue hecha en la direccion del segundo test , correspondiente a iniciar sesion
+## La siguientes 2 simulaciones serán en la direccion del segundo test, correspondiente a iniciar sesion.
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/f5eaf116-6868-4a22-88fe-58784167fb61)
 
-## Tabla con los resultados 
+### Tabla con los resultados de prueba con 100 user en 1 seg.
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/f4c63914-e17e-4bab-b9d6-7451cf0d8468)
 
@@ -35,7 +33,7 @@ La prueba fue hecha en la direccion del segundo test , correspondiente a iniciar
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/549e4600-d339-4d5b-b90d-09f766911332)
 
-## La tabla de resultados es la siguiente
+### La tabla de resultados es la siguiente
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/aaac6928-4611-412f-ba8a-cb6692fb46f0)
 
@@ -47,13 +45,11 @@ La prueba fue hecha en la direccion del segundo test , correspondiente a iniciar
 
 Podemos observar que con 500 usuarios en 1 seg el sistema comienza a sufrir saturacion y mal funcionamiento. En el contexto de simular un ataque DDos.
 
-# Simulacion de 100 usuarios en 10 seg.
+## La siguientes 2 simulaciones serán en la direccion del segundo test, correspondiente a crear usuario.
  
-Simulacion en la direccion del primer test la cual corresponde a crear usuarios.
-
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/fc52dd6e-aa5d-4714-87c3-b25feff928df)
 
-# Tabla con los resultados
+### Tabla con los resultados prueba de 100 usuarios en 10 seg.
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/b5b9589c-f8d9-4d7c-b3d1-5f9fe3db9970)
 
@@ -61,4 +57,14 @@ Simulacion en la direccion del primer test la cual corresponde a crear usuarios.
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/4c135dc8-ffcf-4a09-b3d1-6ca1001443db)
 
+## Realizamos la segunda simulacion con 500 usuarios en 10 seg
 
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/e9e1d73f-873b-43c0-b301-f0e6b97ba870)
+
+### Tabla con los resultados.
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/70a57894-69b3-4bc6-a728-645135d86149)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/573bed66-c954-4422-beff-3d8b01096a6d)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/9c373abd-581e-4ac2-b2ce-b200fe68f184)
