@@ -21,3 +21,5 @@
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/a3c1fb67-5101-497c-9304-d25482ba2839)
 
 ## Sexta simulacion
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/34ecea68-17dc-437b-a4d0-a3a00d04566d)
