@@ -15,3 +15,9 @@
 ## Cuarta simulacion
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/bb4cde47-a576-489c-ab63-c4508513ce93)
+
+## Quinta simulacion
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/a3c1fb67-5101-497c-9304-d25482ba2839)
+
+## Sexta simulacion
