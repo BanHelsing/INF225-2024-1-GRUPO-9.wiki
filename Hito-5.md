@@ -68,3 +68,18 @@ Podemos observar que con 500 usuarios en 1 seg el sistema comienza a sufrir satu
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/573bed66-c954-4422-beff-3d8b01096a6d)
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/9c373abd-581e-4ac2-b2ce-b200fe68f184)
+
+Podemos notar que nuestro sistema no se ve afectado al aumentar a 500 usuarios en 10 segundos.
+
+## Las siguientes 2 simulaciones serán en la direccion del 4to test correspondiente a consultar hora.
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/81438497-0ffc-4af0-942e-fb2f7e278823)
+
+## Tabla con los resultados de 100 users en 1 seg.
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/68ca6958-718c-4241-b343-4866b6f63984)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/3f12edb1-f8f3-4c2f-a877-be61796319e4)
+
+## Realizamos segunda simulacion con 700 usuarios en 1 seg.
+
