@@ -93,3 +93,4 @@ Podemos notar que nuestro sistema no se ve afectado al aumentar a 500 usuarios e
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/4690b56f-2187-4b20-b658-57b18e3bc250)
 
+Si 600 personas en el mismo instante realizaran consultas de una hora médica el sistema no funcionaria completamnete bien , sufriria caídas en ciertos momentos.
