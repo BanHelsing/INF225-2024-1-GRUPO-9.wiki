@@ -31,4 +31,18 @@ La prueba fue hecha en la direccion del segundo test , correspondiente a iniciar
 
 ![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/adeffdf2-3fba-4de0-9264-9182e6213509)
 
+## Realizamos una segunda simulacion con 500 users
 
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/549e4600-d339-4d5b-b90d-09f766911332)
+
+## La tabla de resultados es la siguiente
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/aaac6928-4611-412f-ba8a-cb6692fb46f0)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/91fa7a4a-a1a2-48bf-825e-e45f90d8f114)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/1065e826-55dc-4847-9512-df98c1849c3a)
+
+![image](https://github.com/BanHelsing/INF225-2024-1-GRUPO-9/assets/121909049/98dddb57-f59c-4845-8e4a-7766f8a93372)
+
+Podemos observar que con 500 usuarios el sistema comienza a sufrir saturacion y mal funcionamiento.
